@@ -19,7 +19,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="pkgsniff blocks the hallucinated package reqeusts and suggests requests.">
   <meta property="article:published_time" content="2026-12-11">
-  <meta property="article:modified_time" content="2026-12-18">
+  <meta property="article:modified_time" content="2026-12-20">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="How to check a package before you install it">
   <meta name="twitter:description" content="Six questions to answer before you npm install, pip install or cargo add a package you haven't used: does it exist, how old is it, do people use it, does it run code at install, is it known malware.">
@@ -42,7 +42,7 @@
         "url": "https://djain912.github.io/pkgsniff/check-package-before-install/",
         "mainEntityOfPage": "https://djain912.github.io/pkgsniff/check-package-before-install/",
         "datePublished": "2026-12-11",
-        "dateModified": "2026-12-18",
+        "dateModified": "2026-12-20",
         "inLanguage": "en",
         "image": "https://djain912.github.io/pkgsniff/assets/og-image.jpg",
         "keywords": "is this npm package safe, check npm package before install, check PyPI package malware, npm malware check, pip install safety, typosquatting check, pkgsniff check",
@@ -247,7 +247,7 @@ Blocked: nothing was installed.</pre>
         <p>Every check has an id you can switch on or off. See <a href="../checks/">all 21 checks</a>.</p>
 
         <h2>Check what you've already installed</h2>
-        <p><code>pkgsniff audit</code> looks up every package in your lockfiles in the known-malware list: <code>package-lock.json</code>, <code>pnpm-lock.yaml</code>, <code>yarn.lock</code>, <code>bun.lock</code>, <code>uv.lock</code>, <code>poetry.lock</code>, <code>requirements.txt</code> and <code>Cargo.lock</code>.</p>
+        <p><code>pkgsniff audit</code> looks up every public-registry package in your lockfiles in the known-malware list: <code>package-lock.json</code>, <code>pnpm-lock.yaml</code>, <code>yarn.lock</code>, <code>bun.lock</code>, <code>uv.lock</code>, <code>poetry.lock</code>, <code>requirements.txt</code> and <code>Cargo.lock</code>. Private, git, file, URL and source-less entries are skipped and counted.</p>
         <pre class="code"><span class="p">$</span> pkgsniff audit
 <span class="c">pkgsniff audit: 3 locked packages checked for known malware (0.9s)</span>
 
@@ -271,7 +271,7 @@ BLOCK  flatmap-stream@0.1.1 (npm, package-lock.json): reported as malware: MAL-2
 <span class="p">$</span> pkgsniff init                   <span class="c"># make your AI agents go through it</span></pre>
           <p class="cta-links"><a href="../">pkgsniff home</a> · <a href="https://github.com/Djain912/pkgsniff">GitHub</a> · <a href="https://www.npmjs.com/package/pkgsniff">npm</a></p>
         </aside>
-        <p class="doc-meta">Updated 18 December 2026 · pkgsniff 0.2.7</p>
+        <p class="doc-meta">Updated 20 December 2026 · pkgsniff 0.2.8</p>
       </article>
 
       <nav class="doc-more" aria-label="More guides">
