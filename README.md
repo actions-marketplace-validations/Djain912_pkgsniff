@@ -14,7 +14,7 @@
 
 **[Website](https://djain912.github.io/pkgsniff/)** · [npm](https://www.npmjs.com/package/pkgsniff) · [GitHub Marketplace](https://github.com/marketplace/actions/pkgsniff) · [AI agents guide](docs/agents.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [llms.txt](https://djain912.github.io/pkgsniff/llms.txt)
 
-Guides: [What is slopsquatting?](https://djain912.github.io/pkgsniff/slopsquatting/) · [Stop Claude Code installing bad packages](https://djain912.github.io/pkgsniff/claude-code/) · [MCP server](https://djain912.github.io/pkgsniff/mcp-server/) · [GitHub Action](https://djain912.github.io/pkgsniff/github-action/) · [Check a package before installing](https://djain912.github.io/pkgsniff/check-package-before-install/) · [All 21 checks](https://djain912.github.io/pkgsniff/checks/) · [How it compares](https://djain912.github.io/pkgsniff/compare/)
+Guides: [What is slopsquatting?](https://djain912.github.io/pkgsniff/slopsquatting/) · [Typosquatting on npm and PyPI](https://djain912.github.io/pkgsniff/typosquatting/) · [pip install cv2, sklearn, PIL?](https://djain912.github.io/pkgsniff/pip-install-import-names/) · [Stop Claude Code installing bad packages](https://djain912.github.io/pkgsniff/claude-code/) · [MCP server](https://djain912.github.io/pkgsniff/mcp-server/) · [GitHub Action](https://djain912.github.io/pkgsniff/github-action/) · [Check a package before installing](https://djain912.github.io/pkgsniff/check-package-before-install/) · [All 21 checks](https://djain912.github.io/pkgsniff/checks/) · [How it compares](https://djain912.github.io/pkgsniff/compare/)
 
 </div>
 
@@ -409,7 +409,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: Djain912/pkgsniff@v0.3.0
+      - uses: Djain912/pkgsniff@v0.3.1
 ```
 
 It reads what the pull request adds to `package.json`, `pyproject.toml`, requirements files, `Pipfile`, `Cargo.toml`, `pom.xml`, Gradle build files and version catalogs, and checks those packages with the project's [checks](#choosing-checks). A blocked package fails the job and is marked on the line that added it; the job summary lists every package and why. People's changes are checked too, not just an agent's.
